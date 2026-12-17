@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Own Brand Ltd | Brand, product, packaging and interior design</title>
+  <meta name="description" content="Own Brand Ltd is a design company based in Dorset, offering brand and graphic design, product design, packaging design and interior design.">
+  <link rel="canonical" href="https://ownbrandltd.shop/">
+  <meta name="theme-color" content="#1F4D3F">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="Own Brand Ltd">
+  <meta property="og:title" content="Own Brand Ltd | Design for brands of your own">
+  <meta property="og:description" content="Brand and graphic, product, packaging and interior design. Based in Dorset.">
+  <meta property="og:url" content="https://ownbrandltd.shop/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Own Brand Ltd | Design for brands of your own">
+  <meta name="twitter:description" content="Brand and graphic, product, packaging and interior design. Based in Dorset.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600&display=swap">
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            green: '#1F4D3F',
+            orange: '#E2683C',
+            ink: '#17211D',
+            paper: '#F7F3EA',
+            sand: '#E8DFCB',
+            sage: '#CBDACF',
+            stone: '#8A8F86',
+            soft: '#4C5852'
+          },
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/custom.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Own Brand Ltd",
+    "legalName": "OWN BRAND LTD",
+    "url": "https://ownbrandltd.shop/",
+    "description": "Design company offering brand and graphic design, product design, packaging design and interior design.",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "Company number (England and Wales)",
+      "value": "11140979"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Dorset",
+      "addressCountry": "GB"
+    },
+    "knowsAbout": ["Brand and graphic design", "Product design", "Packaging design", "Interior design"]
+  }
+  </script>
+</head>
+<body class="bg-paper font-sans text-ink antialiased">
+  <a href="#main" class="skip-link bg-ink px-4 py-3 font-semibold text-paper">Skip to main content</a>
+
+  <!-- Service icons, shared by the hero drawing and the service panels -->
+  <svg width="0" height="0" class="absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-graphic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+        <path d="M6 18h52M6 46h52" stroke-width="1.5" stroke-dasharray="3 4"/>
+        <circle cx="28" cy="32" r="14"/>
+        <path d="M42 18v28"/>
+      </symbol>
+      <symbol id="i-product" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M19 9h14v10c0 5 7 7 7 16v16a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4V35c0-9 7-11 7-16z"/>
+        <path d="M19 15h14"/>
+        <path d="M52 9v46M48 9h8M48 55h8" stroke-width="1.5"/>
+      </symbol>
+      <symbol id="i-packaging" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M32 7l23 12v26L32 57 9 45V19z"/>
+        <path d="M9 19l23 12 23-12M32 31v26"/>
+        <path d="M20.5 13l23 12v9" stroke-width="1.5"/>
+      </symbol>
+      <symbol id="i-interior" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M32 5v13M14 36a18 18 0 0 1 36 0z"/>
+        <path d="M27 36a5 5 0 0 0 10 0"/>
+        <path d="M32 46v4M21 45l-2 4M43 45l2 4" stroke-width="1.5"/>
+        <path d="M8 58h48"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="sticky top-0 z-40 border-b border-ink/15 bg-paper">
+    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
+      <a href="#top" class="font-display text-xl font-extrabold tracking-tight text-green">Own Brand Ltd</a>
+      <nav aria-label="Main" class="hidden items-center gap-8 text-[0.95rem] font-medium md:flex">
+        <a class="underline-offset-8 hover:underline" href="#about">About</a>
+        <a class="underline-offset-8 hover:underline" href="#services">Services</a>
+        <a class="underline-offset-8 hover:underline" href="#facts">Key facts</a>
+        <a class="bg-green px-5 py-2.5 font-semibold text-paper transition-colors hover:bg-ink" href="#contact">Contact us</a>
+      </nav>
+      <button id="menu-toggle" type="button" class="min-h-11 border-2 border-green px-4 py-1.5 font-semibold text-green md:hidden" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+    <nav id="mobile-menu" aria-label="Mobile" class="border-t border-ink/15 px-5 pb-5 pt-2 md:hidden" hidden>
+      <a class="block border-b border-ink/10 py-3.5 text-lg font-medium" href="#about">About</a>
+      <a class="block border-b border-ink/10 py-3.5 text-lg font-medium" href="#services">Services</a>
+      <a class="block border-b border-ink/10 py-3.5 text-lg font-medium" href="#facts">Key facts</a>
+      <a class="block py-3.5 text-lg font-medium" href="#contact">Contact us</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1" class="focus:outline-none">
+
+    <section id="top" class="on-green overflow-hidden bg-green text-paper">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-12 lg:gap-10 lg:py-28">
+        <div class="lg:col-span-6">
+          <h1 class="font-display text-5xl font-extrabold leading-none tracking-tight sm:text-6xl lg:text-7xl">Design for brands of your own</h1>
+          <p class="mt-7 max-w-lg text-lg leading-relaxed text-paper/90">Own Brand Ltd is a design company based in Dorset. We offer brand and graphic, product, packaging and interior design, to help a product or a business look like itself.</p>
+          <div class="mt-9 flex flex-wrap gap-4">
+            <a href="#contact" class="bg-orange px-7 py-3.5 font-semibold text-ink transition-colors hover:bg-paper">Contact us</a>
+            <a href="#services" class="border-2 border-paper/70 px-7 py-3 font-semibold transition-colors hover:border-paper hover:bg-paper hover:text-green">See the services</a>
+          </div>
+        </div>
+
+        <!-- Decorative drawing: a flat carton with one face for each kind of design -->
+        <div class="lg:col-span-6" aria-hidden="true">
+          <svg viewBox="0 0 600 450" class="h-auto w-full" focusable="false">
+            <g stroke="#17211D" stroke-width="2" stroke-linejoin="round">
+              <path d="M30 120l10-48h102l11 48z" fill="#F7F3EA"/>
+              <path d="M153 120V52q0-14 14-14h97q14 0 14 14v68z" fill="#E2683C"/>
+              <path d="M278 120l11-48h103l11 48z" fill="#E8DFCB"/>
+              <path d="M403 120V94h125v26z" fill="#CBDACF"/>
+              <path d="M30 330l10 48h102l11-48z" fill="#F7F3EA"/>
+              <path d="M153 330v26h125v-26z" fill="#E2683C"/>
+              <path d="M278 330l11 48h103l11-48z" fill="#E8DFCB"/>
+              <path d="M403 330v68q0 14 14 14h97q14 0 14-14v-68z" fill="#CBDACF"/>
+              <path d="M528 120l26 14v182l-26 14z" fill="#CBDACF"/>
+              <path d="M30 120h123v210H30z" fill="#F7F3EA"/>
+              <path d="M153 120h125v210H153z" fill="#E2683C"/>
+              <path d="M278 120h125v210H278z" fill="#E8DFCB"/>
+              <path d="M403 120h125v210H403z" fill="#CBDACF"/>
+            </g>
+            <g stroke="#F7F3EA" stroke-width="2" stroke-dasharray="7 6" fill="none">
+              <path d="M30 120h498M30 330h498M153 120v210M278 120v210M403 120v210M528 120v210"/>
+            </g>
+            <g color="#17211D">
+              <use href="#i-graphic" x="47" y="181" width="88" height="88"/>
+              <use href="#i-product" x="172" y="181" width="88" height="88"/>
+              <use href="#i-packaging" x="297" y="181" width="88" height="88"/>
+              <use href="#i-interior" x="422" y="181" width="88" height="88"/>
+            </g>
+            <g stroke="#F7F3EA" stroke-opacity=".7" stroke-width="1.5" fill="none">
+              <path d="M30 4v18M4 38h18M554 4v18M578 38h18M30 428v18M4 412h18M554 428v18M578 412h18"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+      <div class="grid gap-8 lg:grid-cols-12">
+        <h2 class="font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:col-span-5">Design that fits together</h2>
+        <div class="max-w-2xl space-y-5 text-lg leading-relaxed lg:col-span-7">
+          <p>A logo sits on a label, the label sits on a box, and the box sits in a room. Own Brand Ltd offers design for each of those layers, so they can be thought about together instead of one at a time.</p>
+          <p>That can mean one piece, such as a label, or the whole set. Either way the aim is the same: design that suits the thing it is for and the people who will use it.</p>
+          <p class="text-soft">OWN BRAND LTD is a private limited company registered in England and Wales, company number 11140979. Based in Dorset.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="bg-white">
+      <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+        <h2 class="font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">Four kinds of design</h2>
+        <p class="mt-4 max-w-2xl text-lg leading-relaxed text-soft">Each can stand on its own, or they can work together under one brand.</p>
+
+        <div class="net mt-12 grid sm:grid-cols-2 lg:grid-cols-4">
+          <article class="face bg-paper p-7 lg:pb-12">
+            <svg class="h-16 w-16" aria-hidden="true" focusable="false"><use href="#i-graphic"/></svg>
+            <h3 class="mt-8 font-display text-2xl font-bold leading-tight lg:min-h-16">Brand and graphic design</h3>
+            <p class="mt-3 leading-relaxed lg:min-h-28">Logos, colour, type and layouts that work together as one identity.</p>
+            <ul class="mt-6 space-y-2 border-t border-ink/40 pt-5 text-[0.95rem]">
+              <li>Logos and wordmarks</li>
+              <li>Colour and type</li>
+              <li>Layouts for print and screen</li>
+            </ul>
+          </article>
+          <article class="face bg-orange p-7 lg:pb-12">
+            <svg class="h-16 w-16" aria-hidden="true" focusable="false"><use href="#i-product"/></svg>
+            <h3 class="mt-8 font-display text-2xl font-bold leading-tight lg:min-h-16">Product design</h3>
+            <p class="mt-3 leading-relaxed lg:min-h-28">Shaping how a product looks and how it is used, from early sketches to a clear design.</p>
+            <ul class="mt-6 space-y-2 border-t border-ink/40 pt-5 text-[0.95rem]">
+              <li>Ideas and sketches</li>
+              <li>Form and proportion</li>
+              <li>Colour and materials</li>
+            </ul>
+          </article>
+          <article class="face bg-sand p-7 lg:pb-12">
+            <svg class="h-16 w-16" aria-hidden="true" focusable="false"><use href="#i-packaging"/></svg>
+            <h3 class="mt-8 font-display text-2xl font-bold leading-tight lg:min-h-16">Packaging design</h3>
+            <p class="mt-3 leading-relaxed lg:min-h-28">Labels, boxes and wraps designed around the product and the brand.</p>
+            <ul class="mt-6 space-y-2 border-t border-ink/40 pt-5 text-[0.95rem]">
+              <li>Labels and wraps</li>
+              <li>Boxes and cartons</li>
+              <li>Packaging artwork</li>
+            </ul>
+          </article>
+          <article class="face bg-sage p-7 lg:pb-12">
+            <svg class="h-16 w-16" aria-hidden="true" focusable="false"><use href="#i-interior"/></svg>
+            <h3 class="mt-8 font-display text-2xl font-bold leading-tight lg:min-h-16">Interior design</h3>
+            <p class="mt-3 leading-relaxed lg:min-h-28">Colour, materials and finishes for a space that should reflect a brand.</p>
+            <ul class="mt-6 space-y-2 border-t border-ink/40 pt-5 text-[0.95rem]">
+              <li>Colour schemes</li>
+              <li>Materials and finishes</li>
+              <li>Decorative details</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="facts" class="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+      <div class="grid items-start gap-12 lg:grid-cols-12">
+        <div class="lg:col-span-5">
+          <h2 class="font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">What it says on the label</h2>
+          <div class="mt-8 space-y-7 text-lg leading-relaxed">
+            <div>
+              <h3 class="font-display text-xl font-bold">Design is the business</h3>
+              <p class="mt-1.5 text-soft">The company is registered for specialised design activities, and that is what it offers.</p>
+            </div>
+            <div>
+              <h3 class="font-display text-xl font-bold">Four services, one company</h3>
+              <p class="mt-1.5 text-soft">Brand, product, packaging and interior design are offered side by side, so one can take account of the others.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-4 border-ink bg-white p-5 sm:p-7 lg:col-span-6 lg:col-start-7">
+          <h3 class="border-b-8 border-ink pb-3 font-display text-3xl font-extrabold tracking-tight sm:text-4xl">Key facts</h3>
+          <dl class="divide-y divide-ink/30">
+            <div class="gap-6 py-3 sm:flex sm:justify-between"><dt class="font-semibold">Legal name</dt><dd class="sm:text-right">OWN BRAND LTD</dd></div>
+            <div class="gap-6 py-3 sm:flex sm:justify-between"><dt class="font-semibold">Legal form</dt><dd class="sm:text-right">Private company limited by shares</dd></div>
+            <div class="gap-6 py-3 sm:flex sm:justify-between"><dt class="font-semibold">Registered in</dt><dd class="sm:text-right">England and Wales</dd></div>
+            <div class="gap-6 py-3 sm:flex sm:justify-between"><dt class="font-semibold">Company number</dt><dd class="sm:text-right">11140979</dd></div>
+            <div class="gap-6 py-3 sm:flex sm:justify-between"><dt class="font-semibold">Incorporated</dt><dd class="sm:text-right">9 January 2018</dd></div>
+            <div class="gap-6 py-3 sm:flex sm:justify-between"><dt class="font-semibold">Registered activity</dt><dd class="sm:text-right">Specialised design activities <span class="whitespace-nowrap">(SIC 74100)</span></dd></div>
+            <div class="gap-6 pt-3 sm:flex sm:justify-between"><dt class="font-semibold">Location</dt><dd class="sm:text-right">Based in Dorset</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="on-green bg-green text-paper">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 sm:px-8 lg:grid-cols-12 lg:py-28">
+        <div class="lg:col-span-5">
+          <h2 class="font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">Contact us by post</h2>
+          <p class="mt-5 text-lg leading-relaxed text-paper/90">If you have something you would like designed, write to us at the registered office. It helps to include:</p>
+          <ul class="mt-5 list-disc space-y-2 pl-5 text-lg leading-relaxed text-paper/90 marker:text-orange">
+            <li>what you would like designed, and what it is for</li>
+            <li>any sizes, materials or dates that matter</li>
+            <li>your name and a return address</li>
+          </ul>
+        </div>
+
+        <div class="envelope bg-paper p-6 text-ink sm:p-9 lg:col-span-6 lg:col-start-7">
+          <div class="flex items-start justify-between gap-6">
+            <h3 class="max-w-xs font-semibold leading-snug">Registered office (post only, not open to visitors)</h3>
+            <div class="stamp shrink-0" aria-hidden="true"><div class="h-full w-full bg-orange"></div></div>
+          </div>
+          <address id="postal-address" class="mt-8 font-display text-xl font-medium not-italic leading-relaxed sm:ml-12 sm:mt-10 sm:text-2xl sm:leading-relaxed">
+            <span class="block">OWN BRAND LTD</span>
+            <span class="block">Osehill Green Farm</span>
+            <span class="block">Glanvilles Wootton</span>
+            <span class="block">Sherborne</span>
+            <span class="block">Dorset</span>
+            <span class="block">DT9 5PY</span>
+          </address>
+          <div class="mt-8 flex flex-wrap items-center gap-4 sm:ml-12">
+            <button id="copy-address" type="button" class="border-2 border-green px-5 py-2.5 font-semibold text-green transition-colors hover:bg-green hover:text-paper" hidden>Copy address</button>
+            <p id="copy-status" role="status" aria-live="polite" class="text-[0.95rem]"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="on-dark bg-ink text-paper">
+    <div class="mx-auto max-w-6xl px-5 py-12 sm:px-8">
+      <div class="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
+        <div class="max-w-xl">
+          <p class="font-display text-xl font-extrabold tracking-tight">Own Brand Ltd</p>
+          <p class="mt-4 text-sm leading-relaxed text-paper/80">OWN BRAND LTD is a private limited company registered in England and Wales, company number 11140979. Registered office: Osehill Green Farm, Glanvilles Wootton, Sherborne, Dorset, DT9 5PY.</p>
+        </div>
+        <div class="flex shrink-0 flex-wrap gap-x-7 gap-y-3 text-sm font-medium">
+          <button type="button" data-dialog="privacy" aria-haspopup="dialog" class="py-2 underline underline-offset-4 hover:text-orange">Privacy Policy</button>
+          <button type="button" data-dialog="terms" aria-haspopup="dialog" class="py-2 underline underline-offset-4 hover:text-orange">Terms of Service</button>
+        </div>
+      </div>
+      <p class="mt-10 border-t border-paper/20 pt-6 text-sm text-paper/80">&copy; 2026 OWN BRAND LTD</p>
+    </div>
+  </footer>
+
+  <dialog id="privacy" class="legal bg-paper p-6 text-ink sm:p-9" aria-labelledby="privacy-title">
+    <div class="flex items-start justify-between gap-6">
+      <h2 id="privacy-title" class="font-display text-3xl font-bold tracking-tight">Privacy Policy</h2>
+      <button type="button" data-close class="min-h-11 shrink-0 border-2 border-green px-4 py-1.5 font-semibold text-green hover:bg-green hover:text-paper">Close</button>
+    </div>
+    <div class="mt-4 leading-relaxed">
+      <h3>Who runs this website</h3>
+      <p>OWN BRAND LTD, a private limited company registered in England and Wales, company number 11140979. Registered office: Osehill Green Farm, Glanvilles Wootton, Sherborne, Dorset, DT9 5PY. You can contact us about privacy by post at that address.</p>
+
+      <h3>What this website collects</h3>
+      <p>This website sets no cookies, has no forms and uses no analytics, advertising or tracking. There are no accounts and nothing to buy. We do not collect personal information from you through it.</p>
+      <p>The "Copy address" button places our postal address on your own device's clipboard. It sends nothing to us.</p>
+
+      <h3>Hosting and outside services</h3>
+      <p>To show you the page, your browser connects to the services below. Each one receives your IP address and basic browser details, and may handle them outside the UK under its own privacy terms.</p>
+      <ul>
+        <li>GitHub Pages hosts this website. GitHub may log visitors' IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub privacy statement</a>.</li>
+        <li>Google Fonts supplies the typefaces. See <a href="https://developers.google.com/fonts/faq/privacy" rel="noopener">Google Fonts and privacy</a>.</li>
+        <li>The Tailwind CSS content delivery network supplies the code that styles the page.</li>
+      </ul>
+      <p>We rely on our legitimate interest in running a working, secure website for this.</p>
+
+      <h3>If you write to us</h3>
+      <p>We use the details in your letter to deal with your enquiry, based on our legitimate interest in answering it or because you have asked about a possible contract. We keep them only as long as that requires, or as long as the law says we must. We do not sell them.</p>
+
+      <h3>Your rights</h3>
+      <p>Under the UK GDPR and the Data Protection Act 2018 you can ask to see the personal information we hold about you, and ask us to correct it, delete it, restrict its use or pass it on. You can also object to how we use it. Write to us at the registered office.</p>
+      <p>The supervisory authority is the Information Commissioner's Office (ICO). You can complain to it at <a href="https://ico.org.uk/make-a-complaint/" rel="noopener">ico.org.uk/make-a-complaint</a>.</p>
+    </div>
+  </dialog>
+
+  <dialog id="terms" class="legal bg-paper p-6 text-ink sm:p-9" aria-labelledby="terms-title">
+    <div class="flex items-start justify-between gap-6">
+      <h2 id="terms-title" class="font-display text-3xl font-bold tracking-tight">Terms of Service</h2>
+      <button type="button" data-close class="min-h-11 shrink-0 border-2 border-green px-4 py-1.5 font-semibold text-green hover:bg-green hover:text-paper">Close</button>
+    </div>
+    <div class="mt-4 leading-relaxed">
+      <h3>About these terms</h3>
+      <p>These terms cover your use of ownbrandltd.shop. The website is run by OWN BRAND LTD, company number 11140979, registered in England and Wales. Registered office: Osehill Green Farm, Glanvilles Wootton, Sherborne, Dorset, DT9 5PY.</p>
+
+      <h3>Information only</h3>
+      <p>This website gives general information about the design services we offer. It is not an online store, and nothing on it is an offer you can accept to form a contract. Any design work would be agreed separately in writing, with its own terms.</p>
+
+      <h3>Using the website</h3>
+      <p>You may view, print and share this page for your own use. Please do not misuse the website, try to disrupt it or use it for anything unlawful.</p>
+
+      <h3>Content</h3>
+      <p>The text, drawings and layout belong to OWN BRAND LTD or are used with permission. Please ask us in writing before reusing them commercially.</p>
+
+      <h3>Links and availability</h3>
+      <p>We are not responsible for other websites we link to. The website is hosted on GitHub Pages and we cannot promise it will always be available or free of errors.</p>
+
+      <h3>Liability</h3>
+      <p>As far as the law allows, we are not liable for loss arising from use of this website or reliance on its general information. Nothing in these terms limits liability that cannot be limited by law, including for death or personal injury caused by negligence, or for fraud. Your rights as a consumer are not affected.</p>
+
+      <h3>Governing law</h3>
+      <p>These terms are governed by the law of England and Wales. If you are a consumer living elsewhere in the UK, you can also bring a claim in your local courts.</p>
+    </div>
+  </dialog>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

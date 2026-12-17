@@ -1,0 +1,36 @@
+html { scroll-padding-top: 5rem; }
+body { overflow-wrap: break-word; }
+h1, h2 { text-wrap: balance; }
+
+:focus-visible { outline: 3px solid #E2683C; outline-offset: 3px; }
+.on-green :focus-visible,
+.on-dark :focus-visible { outline-color: #F7F3EA; }
+
+.skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 60; }
+.skip-link:focus { top: 1rem; }
+
+/* Services: four adjoining faces with dashed fold lines, like a flat carton */
+.net { border: 2px solid #17211D; overflow: hidden; }
+.face { border: 1px dashed rgba(23, 33, 29, .55); margin: -1px 0 0 -1px; }
+
+/* Contact: address set out like the front of an envelope */
+.envelope { box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .55); }
+.stamp {
+  width: 3.75rem; height: 4.5rem; padding: .3rem; background: #FFFDF8;
+  outline: 2px dotted #8A8F86; outline-offset: 0;
+}
+
+dialog.legal { width: min(46rem, calc(100vw - 2rem)); max-height: min(85vh, 54rem); }
+dialog.legal::backdrop { background: rgba(23, 33, 29, .7); }
+dialog.legal h3 { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 700; font-size: 1.125rem; margin-top: 1.5rem; }
+dialog.legal p { margin-top: .5rem; }
+dialog.legal ul { margin-top: .5rem; padding-left: 1.25rem; list-style: disc; }
+dialog.legal a { text-decoration: underline; text-underline-offset: 3px; }
+html:has(dialog[open]) { overflow: hidden; }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
